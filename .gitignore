@@ -1,0 +1,68 @@
+# This .gitignore is for Unity projects
+# Recommended from https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+# ============= #
+# Unity generated #
+# ============= #
+Temp/
+[Ll]ibrary/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Oo]bj/
+[Uu]nityGenerated/
+SharedPublic/
+
+# ====================================== #
+# Visual Studio / MonoDevelop / Rider    #
+# ====================================== #
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.sdf
+*.user
+*.userprefs
+*.sln.docstates
+*.vs/
+*.pidb
+*.booproj
+
+# ============ #
+# OS generated #
+# ============ #
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ========== #
+# JetBrains  #
+# ========== #
+[Rr]ider*/
+*.idea/
+*.idea.*
+*.DotSettings.user
+
+# ====== #
+# VSCode #
+# ====== #
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# =========== #
+# Environment #
+# =========== #
+.env
+.env.local
+
+# ====== #
+# Secrets #
+# ====== #
+secrets/
